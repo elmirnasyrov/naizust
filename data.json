@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T05:32:12+00:00",
-  "updated_msk": "28.11.2026 08:32",
+  "updated": "2026-11-29T05:33:45+00:00",
+  "updated_msk": "29.11.2026 08:33",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -82,16 +82,16 @@
     },
     {
       "position": 12,
-      "artist": "Zivert",
-      "title": "не святая",
-      "query": "Zivert не святая",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
       "position": 13,
-      "artist": "Toxi$ & Дора",
-      "title": "ЗНАК",
-      "query": "Toxi$ ЗНАК",
+      "artist": "Icegergert & Zivert",
+      "title": "БАНК",
+      "query": "Icegergert БАНК",
       "synced": true
     },
     {
@@ -103,16 +103,16 @@
     },
     {
       "position": 15,
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "query": "Kimo Sounds Rise Slow",
+      "artist": "Toxi$ & Дора",
+      "title": "ЗНАК",
+      "query": "Toxi$ ЗНАК",
       "synced": true
     },
     {
       "position": 16,
-      "artist": "Icegergert & Zivert",
-      "title": "БАНК",
-      "query": "Icegergert БАНК",
+      "artist": "Zivert",
+      "title": "не святая",
+      "query": "Zivert не святая",
       "synced": true
     },
     {
@@ -152,16 +152,16 @@
     },
     {
       "position": 22,
-      "artist": "Icegergert",
-      "title": "Флирт",
-      "query": "Icegergert Флирт",
+      "artist": "HOLLYFLAME",
+      "title": "Тону",
+      "query": "HOLLYFLAME Тону",
       "synced": true
     },
     {
       "position": 23,
-      "artist": "HOLLYFLAME",
-      "title": "Тону",
-      "query": "HOLLYFLAME Тону",
+      "artist": "Icegergert",
+      "title": "Флирт",
+      "query": "Icegergert Флирт",
       "synced": true
     },
     {
