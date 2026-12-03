@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T06:45:02+00:00",
-  "updated_msk": "02.12.2026 09:45",
+  "updated": "2026-12-03T07:02:18+00:00",
+  "updated_msk": "03.12.2026 10:02",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -33,16 +33,16 @@
     },
     {
       "position": 5,
-      "artist": "Koss & ПЛУТТО",
-      "title": "Земляк",
-      "query": "Koss Земляк",
+      "artist": "MACAN",
+      "title": "red flag",
+      "query": "MACAN red flag",
       "synced": true
     },
     {
       "position": 6,
-      "artist": "MACAN",
-      "title": "red flag",
-      "query": "MACAN red flag",
+      "artist": "Koss & ПЛУТТО",
+      "title": "Земляк",
+      "query": "Koss Земляк",
       "synced": true
     },
     {
@@ -68,16 +68,16 @@
     },
     {
       "position": 10,
-      "artist": "ENZRO",
-      "title": "Ты не бойся ночи",
-      "query": "ENZRO Ты не бойся ночи",
+      "artist": "BEARWOLF",
+      "title": "Феникс",
+      "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
       "position": 11,
-      "artist": "BEARWOLF",
-      "title": "Феникс",
-      "query": "BEARWOLF Феникс",
+      "artist": "ENZRO",
+      "title": "Ты не бойся ночи",
+      "query": "ENZRO Ты не бойся ночи",
       "synced": true
     },
     {
@@ -131,51 +131,51 @@
     },
     {
       "position": 19,
-      "artist": "Zivert",
-      "title": "не святая",
-      "query": "Zivert не святая",
-      "synced": true
-    },
-    {
-      "position": 20,
-      "artist": "Miyagi & Эндшпиль",
-      "title": "I Got Love (feat. Рем Дигга)",
-      "query": "Miyagi I Got Love",
-      "synced": true
-    },
-    {
-      "position": 21,
       "artist": "Хаски",
       "title": "Божья коровка",
       "query": "Хаски Божья коровка",
       "synced": false
     },
     {
+      "position": 20,
+      "artist": "Zivert",
+      "title": "не святая",
+      "query": "Zivert не святая",
+      "synced": true
+    },
+    {
+      "position": 21,
+      "artist": "Miyagi & Эндшпиль",
+      "title": "I Got Love (feat. Рем Дигга)",
+      "query": "Miyagi I Got Love",
+      "synced": true
+    },
+    {
       "position": 22,
+      "artist": "Weeka",
+      "title": "Международная",
+      "query": "Weeka Международная",
+      "synced": false
+    },
+    {
+      "position": 23,
       "artist": "Татьяна Буланова",
       "title": "Ледяное сердце",
       "query": "Татьяна Буланова Ледяное сердце",
       "synced": true
     },
     {
-      "position": 23,
+      "position": 24,
       "artist": "Icegergert",
       "title": "Флирт",
       "query": "Icegergert Флирт",
       "synced": true
     },
     {
-      "position": 24,
+      "position": 25,
       "artist": "madk1d & VILLIAN",
       "title": "8 миля",
       "query": "madk1d 8 миля",
-      "synced": true
-    },
-    {
-      "position": 25,
-      "artist": "HOLLYFLAME",
-      "title": "Тону",
-      "query": "HOLLYFLAME Тону",
       "synced": true
     }
   ]
