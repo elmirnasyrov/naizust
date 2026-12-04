@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T07:02:18+00:00",
-  "updated_msk": "03.12.2026 10:02",
+  "updated": "2026-12-04T05:40:46+00:00",
+  "updated_msk": "04.12.2026 08:40",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -26,16 +26,16 @@
     },
     {
       "position": 4,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "MACAN",
+      "title": "red flag",
+      "query": "MACAN red flag",
       "synced": true
     },
     {
       "position": 5,
-      "artist": "MACAN",
-      "title": "red flag",
-      "query": "MACAN red flag",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
       "synced": true
     },
     {
@@ -166,16 +166,16 @@
     },
     {
       "position": 24,
-      "artist": "Icegergert",
-      "title": "Флирт",
-      "query": "Icegergert Флирт",
+      "artist": "madk1d & VILLIAN",
+      "title": "8 миля",
+      "query": "madk1d 8 миля",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "madk1d & VILLIAN",
-      "title": "8 миля",
-      "query": "madk1d 8 миля",
+      "artist": "Icegergert",
+      "title": "Флирт",
+      "query": "Icegergert Флирт",
       "synced": true
     }
   ]
