@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T05:30:42+00:00",
-  "updated_msk": "05.12.2026 08:30",
+  "updated": "2026-12-06T05:31:38+00:00",
+  "updated_msk": "06.12.2026 08:31",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -26,30 +26,30 @@
     },
     {
       "position": 4,
-      "artist": "MACAN",
-      "title": "red flag",
-      "query": "MACAN red flag",
-      "synced": true
-    },
-    {
-      "position": 5,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
-      "synced": true
-    },
-    {
-      "position": 6,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
-      "position": 7,
+      "position": 5,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
+      "synced": true
+    },
+    {
+      "position": 6,
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "synced": true
+    },
+    {
+      "position": 7,
+      "artist": "MACAN",
+      "title": "red flag",
+      "query": "MACAN red flag",
       "synced": true
     },
     {
@@ -68,10 +68,10 @@
     },
     {
       "position": 10,
-      "artist": "MATRANG",
-      "title": "Но забудь",
-      "query": "MATRANG Но забудь",
-      "synced": true
+      "artist": "ANIKV & Сюзанна",
+      "title": "Первый снег",
+      "query": "ANIKV Первый снег",
+      "synced": false
     },
     {
       "position": 11,
@@ -89,9 +89,9 @@
     },
     {
       "position": 13,
-      "artist": "NAVAI",
-      "title": "Сгореть",
-      "query": "NAVAI Сгореть",
+      "artist": "MATRANG",
+      "title": "Но забудь",
+      "query": "MATRANG Но забудь",
       "synced": true
     },
     {
@@ -103,24 +103,24 @@
     },
     {
       "position": 15,
+      "artist": "NAVAI",
+      "title": "Сгореть",
+      "query": "NAVAI Сгореть",
+      "synced": true
+    },
+    {
+      "position": 16,
       "artist": "Kimo Sounds",
       "title": "Rise Slow",
       "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
-      "position": 16,
+      "position": 17,
       "artist": "Toxi$ & Дора",
       "title": "ЗНАК",
       "query": "Toxi$ ЗНАК",
       "synced": true
-    },
-    {
-      "position": 17,
-      "artist": "ANIKV & Сюзанна",
-      "title": "Первый снег",
-      "query": "ANIKV Первый снег",
-      "synced": false
     },
     {
       "position": 18,
@@ -131,51 +131,51 @@
     },
     {
       "position": 19,
-      "artist": "madk1d",
-      "title": "так п***й",
-      "query": "madk1d так п***й",
-      "synced": false
-    },
-    {
-      "position": 20,
       "artist": "Weeka",
       "title": "Международная",
       "query": "Weeka Международная",
       "synced": false
     },
     {
+      "position": 20,
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
+      "synced": true
+    },
+    {
       "position": 21,
+      "artist": "YASMI & MACAN",
+      "title": "Sofia Coppola",
+      "query": "YASMI Sofia Coppola",
+      "synced": false
+    },
+    {
+      "position": 22,
       "artist": "Хаски",
       "title": "Божья коровка",
       "query": "Хаски Божья коровка",
       "synced": false
     },
     {
-      "position": 22,
+      "position": 23,
+      "artist": "madk1d",
+      "title": "так п***й",
+      "query": "madk1d так п***й",
+      "synced": false
+    },
+    {
+      "position": 24,
       "artist": "Zivert",
       "title": "не святая",
       "query": "Zivert не святая",
       "synced": true
     },
     {
-      "position": 23,
+      "position": 25,
       "artist": "Miyagi & Эндшпиль",
       "title": "I Got Love (feat. Рем Дигга)",
       "query": "Miyagi I Got Love",
-      "synced": true
-    },
-    {
-      "position": 24,
-      "artist": "Татьяна Буланова",
-      "title": "Ледяное сердце",
-      "query": "Татьяна Буланова Ледяное сердце",
-      "synced": true
-    },
-    {
-      "position": 25,
-      "artist": "CODE KUNST",
-      "title": "Love is Blind (feat. Jung Kook)",
-      "query": "CODE KUNST Love is Blind",
       "synced": true
     }
   ]
