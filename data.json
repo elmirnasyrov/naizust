@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T15:51:57+00:00",
-  "updated_msk": "08.12.2026 18:51",
+  "updated": "2026-12-10T20:05:27+00:00",
+  "updated_msk": "10.12.2026 23:05",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -12,16 +12,16 @@
     },
     {
       "position": 2,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
       "synced": true
     },
     {
       "position": 3,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
@@ -47,24 +47,24 @@
     },
     {
       "position": 7,
-      "artist": "MACAN",
-      "title": "red flag",
-      "query": "MACAN red flag",
-      "synced": true
-    },
-    {
-      "position": 8,
-      "artist": "ANIKV & Сюзанна",
-      "title": "Первый снег",
-      "query": "ANIKV Первый снег",
-      "synced": false
-    },
-    {
-      "position": 9,
       "artist": "Хаски",
       "title": "Божья коровка",
       "query": "Хаски Божья коровка",
       "synced": false
+    },
+    {
+      "position": 8,
+      "artist": "Weeka",
+      "title": "Международная",
+      "query": "Weeka Международная",
+      "synced": false
+    },
+    {
+      "position": 9,
+      "artist": "YASMI & MACAN",
+      "title": "Sofia Coppola",
+      "query": "YASMI Sofia Coppola",
+      "synced": true
     },
     {
       "position": 10,
@@ -75,86 +75,86 @@
     },
     {
       "position": 11,
-      "artist": "Weeka",
-      "title": "Международная",
-      "query": "Weeka Международная",
-      "synced": false
-    },
-    {
-      "position": 12,
       "artist": "NEXTIME & Даник",
       "title": "КИС Ю",
       "query": "NEXTIME КИС Ю",
       "synced": true
     },
     {
-      "position": 13,
-      "artist": "ENZRO",
-      "title": "Ты не бойся ночи",
-      "query": "ENZRO Ты не бойся ночи",
+      "position": 12,
+      "artist": "MACAN",
+      "title": "red flag",
+      "query": "MACAN red flag",
       "synced": true
     },
     {
-      "position": 14,
-      "artist": "YASMI & MACAN",
-      "title": "Sofia Coppola",
-      "query": "YASMI Sofia Coppola",
-      "synced": false
-    },
-    {
-      "position": 15,
+      "position": 13,
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "title": "Movin' To The Sun",
       "query": "HUGEL Movin' To The Sun",
       "synced": true
     },
     {
-      "position": 16,
+      "position": 14,
+      "artist": "ENZRO",
+      "title": "Ты не бойся ночи",
+      "query": "ENZRO Ты не бойся ночи",
+      "synced": true
+    },
+    {
+      "position": 15,
       "artist": "NAVAI",
       "title": "Сгореть",
       "query": "NAVAI Сгореть",
       "synced": true
     },
     {
-      "position": 17,
+      "position": 16,
       "artist": "Kimo Sounds",
       "title": "Rise Slow",
       "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
-      "position": 18,
-      "artist": "MATRANG",
-      "title": "Но забудь",
-      "query": "MATRANG Но забудь",
-      "synced": true
-    },
-    {
-      "position": 19,
+      "position": 17,
       "artist": "Toxi$ & Дора",
       "title": "ЗНАК",
       "query": "Toxi$ ЗНАК",
       "synced": true
     },
     {
-      "position": 20,
+      "position": 18,
+      "artist": "ANIKV & Сюзанна",
+      "title": "Первый снег",
+      "query": "ANIKV Первый снег",
+      "synced": false
+    },
+    {
+      "position": 19,
       "artist": "Icegergert & Zivert",
       "title": "БАНК",
       "query": "Icegergert БАНК",
       "synced": true
     },
     {
-      "position": 21,
+      "position": 20,
       "artist": "Zivert",
       "title": "GAZ",
       "query": "Zivert GAZ",
       "synced": true
     },
     {
+      "position": 21,
+      "artist": "NEMIGA & Дорогой Дневник",
+      "title": "Весь этот мир",
+      "query": "NEMIGA Весь этот мир",
+      "synced": true
+    },
+    {
       "position": 22,
-      "artist": "Zivert",
-      "title": "не святая",
-      "query": "Zivert не святая",
+      "artist": "MATRANG",
+      "title": "Но забудь",
+      "query": "MATRANG Но забудь",
       "synced": true
     },
     {
@@ -166,17 +166,17 @@
     },
     {
       "position": 24,
-      "artist": "Татьяна Буланова",
-      "title": "Ледяное сердце",
-      "query": "Татьяна Буланова Ледяное сердце",
+      "artist": "Zivert",
+      "title": "не святая",
+      "query": "Zivert не святая",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "madk1d",
-      "title": "так п***й",
-      "query": "madk1d так п***й",
-      "synced": false
+      "artist": "Miyagi & Эндшпиль",
+      "title": "I Got Love (feat. Рем Дигга)",
+      "query": "Miyagi I Got Love",
+      "synced": true
     }
   ]
 }
