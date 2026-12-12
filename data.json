@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T21:19:57+00:00",
-  "updated_msk": "12.12.2026 00:19",
+  "updated": "2026-12-12T20:00:25+00:00",
+  "updated_msk": "12.12.2026 23:00",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -12,45 +12,45 @@
     },
     {
       "position": 2,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
-      "synced": true
-    },
-    {
-      "position": 3,
       "artist": "МАЯК X",
       "title": "Украсть тебя",
       "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
+      "position": 3,
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
+      "synced": true
+    },
+    {
       "position": 4,
+      "artist": "Miyagi",
+      "title": "15 (feat. Эндшпиль & MATRANG)",
+      "query": "Miyagi 15",
+      "synced": false
+    },
+    {
+      "position": 5,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
-      "position": 5,
+      "position": 6,
       "artist": "Miyagi",
       "title": "Туча",
       "query": "Miyagi Туча",
       "synced": false
     },
     {
-      "position": 6,
+      "position": 7,
       "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
       "title": "Flower In A Hurricane [From GTAVI: Original Score]",
       "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
       "synced": true
-    },
-    {
-      "position": 7,
-      "artist": "Miyagi",
-      "title": "15 (feat. Эндшпиль & MATRANG)",
-      "query": "Miyagi 15",
-      "synced": false
     },
     {
       "position": 8,
@@ -61,44 +61,44 @@
     },
     {
       "position": 9,
-      "artist": "Хаски",
-      "title": "Божья коровка",
-      "query": "Хаски Божья коровка",
-      "synced": false
-    },
-    {
-      "position": 10,
       "artist": "Miyagi",
       "title": "Promises (feat. onna badvibes)",
       "query": "Miyagi Promises",
       "synced": true
     },
     {
+      "position": 10,
+      "artist": "Miyagi",
+      "title": "Дорога (feat. Mav-d & TumaniYO)",
+      "query": "Miyagi Дорога",
+      "synced": false
+    },
+    {
       "position": 11,
-      "artist": "NEXTIME & Даник",
-      "title": "КИС Ю",
-      "query": "NEXTIME КИС Ю",
-      "synced": true
+      "artist": "Miyagi",
+      "title": "Руины (feat. Эндшпиль & TumaniYO)",
+      "query": "Miyagi Руины",
+      "synced": false
     },
     {
       "position": 12,
-      "artist": "BEARWOLF",
-      "title": "Феникс",
-      "query": "BEARWOLF Феникс",
-      "synced": true
+      "artist": "Miyagi",
+      "title": "Zatoichi (feat. PAPILLON)",
+      "query": "Miyagi Zatoichi",
+      "synced": false
     },
     {
       "position": 13,
-      "artist": "YASMI & MACAN",
-      "title": "Sofia Coppola",
-      "query": "YASMI Sofia Coppola",
-      "synced": true
+      "artist": "Хаски",
+      "title": "Божья коровка",
+      "query": "Хаски Божья коровка",
+      "synced": false
     },
     {
       "position": 14,
-      "artist": "Weeka",
-      "title": "Международная",
-      "query": "Weeka Международная",
+      "artist": "BEARWOLF",
+      "title": "Феникс",
+      "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
@@ -110,30 +110,30 @@
     },
     {
       "position": 16,
-      "artist": "Miyagi",
-      "title": "Дорога (feat. Mav-d & TumaniYO)",
-      "query": "Miyagi Дорога",
-      "synced": false
+      "artist": "NEXTIME & Даник",
+      "title": "КИС Ю",
+      "query": "NEXTIME КИС Ю",
+      "synced": true
     },
     {
       "position": 17,
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
+      "synced": true
+    },
+    {
+      "position": 18,
       "artist": "HUGEL, Imael Angel & Ultra Naté",
       "title": "Movin' To The Sun",
       "query": "HUGEL Movin' To The Sun",
       "synced": true
     },
     {
-      "position": 18,
-      "artist": "Miyagi",
-      "title": "Руины (feat. Эндшпиль & TumaniYO)",
-      "query": "Miyagi Руины",
-      "synced": false
-    },
-    {
       "position": 19,
-      "artist": "MACAN",
-      "title": "red flag",
-      "query": "MACAN red flag",
+      "artist": "YASMI & MACAN",
+      "title": "Sofia Coppola",
+      "query": "YASMI Sofia Coppola",
       "synced": true
     },
     {
@@ -145,37 +145,37 @@
     },
     {
       "position": 21,
-      "artist": "Miyagi",
-      "title": "Zatoichi (feat. PAPILLON)",
-      "query": "Miyagi Zatoichi",
-      "synced": false
+      "artist": "Weeka",
+      "title": "Международная",
+      "query": "Weeka Международная",
+      "synced": true
     },
     {
       "position": 22,
-      "artist": "NAVAI",
-      "title": "Сгореть",
-      "query": "NAVAI Сгореть",
-      "synced": true
+      "artist": "Miyagi",
+      "title": "Бездна (feat. Эндшпиль & Mav-d)",
+      "query": "Miyagi Бездна",
+      "synced": false
     },
     {
       "position": 23,
-      "artist": "Icegergert & Zivert",
-      "title": "БАНК",
-      "query": "Icegergert БАНК",
-      "synced": true
+      "artist": "Miyagi",
+      "title": "На дне (feat. Эндшпиль)",
+      "query": "Miyagi На дне",
+      "synced": false
     },
     {
       "position": 24,
-      "artist": "Toxi$ & Дора",
-      "title": "ЗНАК",
-      "query": "Toxi$ ЗНАК",
+      "artist": "Miyagi",
+      "title": "Нутро (feat. Ollane & TumaniYO)",
+      "query": "Miyagi Нутро",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "NEMIGA & Дорогой Дневник",
-      "title": "Весь этот мир",
-      "query": "NEMIGA Весь этот мир",
+      "artist": "MACAN",
+      "title": "red flag",
+      "query": "MACAN red flag",
       "synced": true
     }
   ]
