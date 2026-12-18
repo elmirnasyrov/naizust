@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T11:13:29+00:00",
-  "updated_msk": "17.12.2026 14:13",
+  "updated": "2026-12-18T10:45:36+00:00",
+  "updated_msk": "18.12.2026 13:45",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -12,51 +12,51 @@
     },
     {
       "position": 2,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
-      "synced": true
-    },
-    {
-      "position": 3,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
-      "synced": true
-    },
-    {
-      "position": 4,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
+      "position": 3,
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
+      "synced": true
+    },
+    {
+      "position": 4,
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
+      "synced": true
+    },
+    {
       "position": 5,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "MACAN",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
       "synced": true
     },
     {
       "position": 6,
-      "artist": "Miyagi",
-      "title": "15 (feat. Endshpil & MATRANG)",
-      "query": "Miyagi 15",
-      "synced": true
-    },
-    {
-      "position": 7,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
       "synced": true
     },
     {
+      "position": 7,
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "synced": true
+    },
+    {
       "position": 8,
       "artist": "Miyagi",
-      "title": "Туча",
-      "query": "Miyagi Туча",
+      "title": "15 (feat. Endshpil & MATRANG)",
+      "query": "Miyagi 15",
       "synced": true
     },
     {
@@ -68,114 +68,114 @@
     },
     {
       "position": 10,
+      "artist": "MACAN",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
+      "synced": true
+    },
+    {
+      "position": 11,
       "artist": "BEARWOLF",
       "title": "Феникс",
       "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
-      "position": 11,
-      "artist": "Weeka",
-      "title": "Международная",
-      "query": "Weeka Международная",
+      "position": 12,
+      "artist": "MACAN",
+      "title": "Бонсай",
+      "query": "MACAN Бонсай",
       "synced": true
     },
     {
-      "position": 12,
+      "position": 13,
+      "artist": "Miyagi",
+      "title": "Туча",
+      "query": "Miyagi Туча",
+      "synced": true
+    },
+    {
+      "position": 14,
       "artist": "ENZRO",
       "title": "Ты не бойся ночи",
       "query": "ENZRO Ты не бойся ночи",
       "synced": true
     },
     {
-      "position": 13,
+      "position": 15,
+      "artist": "MACAN",
+      "title": "MAX",
+      "query": "MACAN MAX",
+      "synced": true
+    },
+    {
+      "position": 16,
+      "artist": "MACAN",
+      "title": "Terminal C",
+      "query": "MACAN Terminal C",
+      "synced": true
+    },
+    {
+      "position": 17,
+      "artist": "Weeka",
+      "title": "Международная",
+      "query": "Weeka Международная",
+      "synced": true
+    },
+    {
+      "position": 18,
       "artist": "Хаски",
       "title": "Божья коровка",
       "query": "Хаски Божья коровка",
       "synced": false
     },
     {
-      "position": 14,
+      "position": 19,
       "artist": "NEXTIME & Даник",
       "title": "КИС Ю",
       "query": "NEXTIME КИС Ю",
       "synced": true
     },
     {
-      "position": 15,
-      "artist": "YASMI & MACAN",
-      "title": "Sofia Coppola",
-      "query": "YASMI Sofia Coppola",
+      "position": 20,
+      "artist": "MACAN & YASMI",
+      "title": "tipa",
+      "query": "MACAN tipa",
       "synced": true
     },
     {
-      "position": 16,
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
-      "title": "Movin' To The Sun",
-      "query": "HUGEL Movin' To The Sun",
-      "synced": true
-    },
-    {
-      "position": 17,
-      "artist": "Miyagi",
-      "title": "Promises (feat. onna badvibes)",
-      "query": "Miyagi Promises",
-      "synced": true
-    },
-    {
-      "position": 18,
+      "position": 21,
       "artist": "NAVAI",
       "title": "Сгореть",
       "query": "NAVAI Сгореть",
       "synced": true
     },
     {
-      "position": 19,
-      "artist": "Miyagi",
-      "title": "Руины (feat. Endshpil & TumaniYO)",
-      "query": "Miyagi Руины",
+      "position": 22,
+      "artist": "HUGEL, Imael Angel & Ultra Naté",
+      "title": "Movin' To The Sun",
+      "query": "HUGEL Movin' To The Sun",
       "synced": true
     },
     {
-      "position": 20,
+      "position": 23,
       "artist": "Icegergert & Zivert",
       "title": "БАНК",
       "query": "Icegergert БАНК",
       "synced": true
     },
     {
-      "position": 21,
-      "artist": "NEMIGA & Дорогой Дневник",
-      "title": "Весь этот мир",
-      "query": "NEMIGA Весь этот мир",
-      "synced": true
-    },
-    {
-      "position": 22,
-      "artist": "Miyagi",
-      "title": "На дне (feat. Endshpil)",
-      "query": "Miyagi На дне",
-      "synced": false
-    },
-    {
-      "position": 23,
-      "artist": "Wham!",
-      "title": "Last Christmas (Single Version)",
-      "query": "Wham! Last Christmas (Single Version)",
-      "synced": true
-    },
-    {
       "position": 24,
-      "artist": "Miyagi",
-      "title": "Дорога (feat. Mav-d & TumaniYO)",
-      "query": "Miyagi Дорога",
+      "artist": "MACAN",
+      "title": "I AM 2 (Intro)",
+      "query": "MACAN I AM 2 (Intro)",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "Zivert",
-      "title": "GAZ",
-      "query": "Zivert GAZ",
+      "artist": "YASMI & MACAN",
+      "title": "Sofia Coppola",
+      "query": "YASMI Sofia Coppola",
       "synced": true
     }
   ]
