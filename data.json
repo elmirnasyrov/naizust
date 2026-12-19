@@ -1,181 +1,181 @@
 {
-  "updated": "2026-12-18T10:45:36+00:00",
-  "updated_msk": "18.12.2026 13:45",
+  "updated": "2026-12-19T10:16:32+00:00",
+  "updated_msk": "19.12.2026 13:16",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
       "position": 1,
-      "artist": "Icegergert & A-THIS 52",
-      "title": "Не виновен",
-      "query": "Icegergert Не виновен",
-      "synced": true
-    },
-    {
-      "position": 2,
-      "artist": "Koss & ПЛУТТО",
-      "title": "Земляк",
-      "query": "Koss Земляк",
-      "synced": true
-    },
-    {
-      "position": 3,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
-      "synced": true
-    },
-    {
-      "position": 4,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
-      "synced": true
-    },
-    {
-      "position": 5,
       "artist": "MACAN",
       "title": "Без названия 2",
       "query": "MACAN Без названия 2",
       "synced": true
     },
     {
-      "position": 6,
-      "artist": "By Индия, Xcho & МОТ",
-      "title": "Шадэ",
-      "query": "By Индия Шадэ",
-      "synced": true
-    },
-    {
-      "position": 7,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
-      "synced": true
-    },
-    {
-      "position": 8,
-      "artist": "Miyagi",
-      "title": "15 (feat. Endshpil & MATRANG)",
-      "query": "Miyagi 15",
-      "synced": true
-    },
-    {
-      "position": 9,
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "query": "Kimo Sounds Rise Slow",
-      "synced": true
-    },
-    {
-      "position": 10,
-      "artist": "MACAN",
-      "title": "Goodbye America",
-      "query": "MACAN Goodbye America",
-      "synced": true
-    },
-    {
-      "position": 11,
-      "artist": "BEARWOLF",
-      "title": "Феникс",
-      "query": "BEARWOLF Феникс",
-      "synced": true
-    },
-    {
-      "position": 12,
-      "artist": "MACAN",
-      "title": "Бонсай",
-      "query": "MACAN Бонсай",
-      "synced": true
-    },
-    {
-      "position": 13,
-      "artist": "Miyagi",
-      "title": "Туча",
-      "query": "Miyagi Туча",
-      "synced": true
-    },
-    {
-      "position": 14,
-      "artist": "ENZRO",
-      "title": "Ты не бойся ночи",
-      "query": "ENZRO Ты не бойся ночи",
-      "synced": true
-    },
-    {
-      "position": 15,
-      "artist": "MACAN",
-      "title": "MAX",
-      "query": "MACAN MAX",
-      "synced": true
-    },
-    {
-      "position": 16,
+      "position": 2,
       "artist": "MACAN",
       "title": "Terminal C",
       "query": "MACAN Terminal C",
       "synced": true
     },
     {
-      "position": 17,
-      "artist": "Weeka",
-      "title": "Международная",
-      "query": "Weeka Международная",
+      "position": 3,
+      "artist": "MACAN",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
       "synced": true
     },
     {
-      "position": 18,
-      "artist": "Хаски",
-      "title": "Божья коровка",
-      "query": "Хаски Божья коровка",
-      "synced": false
-    },
-    {
-      "position": 19,
-      "artist": "NEXTIME & Даник",
-      "title": "КИС Ю",
-      "query": "NEXTIME КИС Ю",
+      "position": 4,
+      "artist": "MACAN",
+      "title": "MAX",
+      "query": "MACAN MAX",
       "synced": true
     },
     {
-      "position": 20,
+      "position": 5,
       "artist": "MACAN & YASMI",
       "title": "tipa",
       "query": "MACAN tipa",
       "synced": true
     },
     {
-      "position": 21,
-      "artist": "NAVAI",
-      "title": "Сгореть",
-      "query": "NAVAI Сгореть",
+      "position": 6,
+      "artist": "Icegergert & A-THIS 52",
+      "title": "Не виновен",
+      "query": "Icegergert Не виновен",
       "synced": true
     },
     {
-      "position": 22,
-      "artist": "HUGEL, Imael Angel & Ultra Naté",
-      "title": "Movin' To The Sun",
-      "query": "HUGEL Movin' To The Sun",
+      "position": 7,
+      "artist": "MACAN",
+      "title": "Бонсай",
+      "query": "MACAN Бонсай",
       "synced": true
     },
     {
-      "position": 23,
-      "artist": "Icegergert & Zivert",
-      "title": "БАНК",
-      "query": "Icegergert БАНК",
+      "position": 8,
+      "artist": "MACAN & Step",
+      "title": "77 rus",
+      "query": "MACAN 77 rus",
       "synced": true
     },
     {
-      "position": 24,
+      "position": 9,
+      "artist": "MACAN & Полка",
+      "title": "Запах духов",
+      "query": "MACAN Запах духов",
+      "synced": true
+    },
+    {
+      "position": 10,
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
+      "synced": true
+    },
+    {
+      "position": 11,
+      "artist": "MACAN",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
+      "synced": true
+    },
+    {
+      "position": 12,
+      "artist": "MACAN",
+      "title": "Sade",
+      "query": "MACAN Sade",
+      "synced": true
+    },
+    {
+      "position": 13,
+      "artist": "MACAN",
+      "title": "Из-за тебя",
+      "query": "MACAN Из-за тебя",
+      "synced": true
+    },
+    {
+      "position": 14,
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
+      "synced": true
+    },
+    {
+      "position": 15,
+      "artist": "MACAN & Kiliana",
+      "title": "Нас укроет ночь",
+      "query": "MACAN Нас укроет ночь",
+      "synced": true
+    },
+    {
+      "position": 16,
+      "artist": "Koss & ПЛУТТО",
+      "title": "Земляк",
+      "query": "Koss Земляк",
+      "synced": true
+    },
+    {
+      "position": 17,
+      "artist": "MACAN & Step",
+      "title": "99 rus",
+      "query": "MACAN 99 rus",
+      "synced": true
+    },
+    {
+      "position": 18,
+      "artist": "MACAN",
+      "title": "Formula 1",
+      "query": "MACAN Formula 1",
+      "synced": true
+    },
+    {
+      "position": 19,
+      "artist": "MACAN",
+      "title": "365",
+      "query": "MACAN 365",
+      "synced": true
+    },
+    {
+      "position": 20,
       "artist": "MACAN",
       "title": "I AM 2 (Intro)",
       "query": "MACAN I AM 2 (Intro)",
       "synced": true
     },
     {
+      "position": 21,
+      "artist": "MACAN & Jakone",
+      "title": "Темнота друг молодежи",
+      "query": "MACAN Темнота друг молодежи",
+      "synced": true
+    },
+    {
+      "position": 22,
+      "artist": "MACAN",
+      "title": "Ничего не бойся, я с тобой",
+      "query": "MACAN Ничего не бойся, я с тобой",
+      "synced": true
+    },
+    {
+      "position": 23,
+      "artist": "By Индия, Xcho & МОТ",
+      "title": "Шадэ",
+      "query": "By Индия Шадэ",
+      "synced": true
+    },
+    {
+      "position": 24,
+      "artist": "MACAN",
+      "title": "Сколько",
+      "query": "MACAN Сколько",
+      "synced": true
+    },
+    {
       "position": 25,
-      "artist": "YASMI & MACAN",
-      "title": "Sofia Coppola",
-      "query": "YASMI Sofia Coppola",
+      "artist": "MACAN & Вектор А",
+      "title": "Забываю дышать",
+      "query": "MACAN Забываю дышать",
       "synced": true
     }
   ]
