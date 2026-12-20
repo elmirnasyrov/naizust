@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T10:16:32+00:00",
-  "updated_msk": "19.12.2026 13:16",
+  "updated": "2026-12-20T10:22:08+00:00",
+  "updated_msk": "20.12.2026 13:22",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -54,23 +54,23 @@
     },
     {
       "position": 8,
-      "artist": "MACAN & Step",
-      "title": "77 rus",
-      "query": "MACAN 77 rus",
-      "synced": true
-    },
-    {
-      "position": 9,
       "artist": "MACAN & Полка",
       "title": "Запах духов",
       "query": "MACAN Запах духов",
       "synced": true
     },
     {
+      "position": 9,
+      "artist": "MACAN & Kiliana",
+      "title": "Нас укроет ночь",
+      "query": "MACAN Нас укроет ночь",
+      "synced": true
+    },
+    {
       "position": 10,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
+      "artist": "MACAN & Step",
+      "title": "77 rus",
+      "query": "MACAN 77 rus",
       "synced": true
     },
     {
@@ -83,29 +83,29 @@
     {
       "position": 12,
       "artist": "MACAN",
-      "title": "Sade",
-      "query": "MACAN Sade",
-      "synced": true
-    },
-    {
-      "position": 13,
-      "artist": "MACAN",
       "title": "Из-за тебя",
       "query": "MACAN Из-за тебя",
       "synced": true
     },
     {
+      "position": 13,
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
+      "synced": true
+    },
+    {
       "position": 14,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
+      "artist": "MACAN & Step",
+      "title": "99 rus",
+      "query": "MACAN 99 rus",
       "synced": true
     },
     {
       "position": 15,
-      "artist": "MACAN & Kiliana",
-      "title": "Нас укроет ночь",
-      "query": "MACAN Нас укроет ночь",
+      "artist": "MACAN",
+      "title": "Sade",
+      "query": "MACAN Sade",
       "synced": true
     },
     {
@@ -117,9 +117,9 @@
     },
     {
       "position": 17,
-      "artist": "MACAN & Step",
-      "title": "99 rus",
-      "query": "MACAN 99 rus",
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
@@ -138,37 +138,37 @@
     },
     {
       "position": 20,
-      "artist": "MACAN",
-      "title": "I AM 2 (Intro)",
-      "query": "MACAN I AM 2 (Intro)",
-      "synced": true
-    },
-    {
-      "position": 21,
       "artist": "MACAN & Jakone",
       "title": "Темнота друг молодежи",
       "query": "MACAN Темнота друг молодежи",
       "synced": true
     },
     {
-      "position": 22,
+      "position": 21,
       "artist": "MACAN",
       "title": "Ничего не бойся, я с тобой",
       "query": "MACAN Ничего не бойся, я с тобой",
       "synced": true
     },
     {
-      "position": 23,
+      "position": 22,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
       "synced": true
     },
     {
-      "position": 24,
+      "position": 23,
       "artist": "MACAN",
       "title": "Сколько",
       "query": "MACAN Сколько",
+      "synced": true
+    },
+    {
+      "position": 24,
+      "artist": "MACAN",
+      "title": "I AM 2 (Intro)",
+      "query": "MACAN I AM 2 (Intro)",
       "synced": true
     },
     {
