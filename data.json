@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T12:15:58+00:00",
-  "updated_msk": "21.12.2026 15:15",
+  "updated": "2026-12-22T12:00:20+00:00",
+  "updated_msk": "22.12.2026 15:00",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -19,30 +19,30 @@
     },
     {
       "position": 3,
+      "artist": "MACAN & Kiliana",
+      "title": "Нас укроет ночь",
+      "query": "MACAN Нас укроет ночь",
+      "synced": true
+    },
+    {
+      "position": 4,
       "artist": "MACAN",
       "title": "Goodbye America",
       "query": "MACAN Goodbye America",
       "synced": true
     },
     {
-      "position": 4,
+      "position": 5,
       "artist": "MACAN",
       "title": "MAX",
       "query": "MACAN MAX",
       "synced": true
     },
     {
-      "position": 5,
+      "position": 6,
       "artist": "MACAN & YASMI",
       "title": "tipa",
       "query": "MACAN tipa",
-      "synced": true
-    },
-    {
-      "position": 6,
-      "artist": "MACAN & Kiliana",
-      "title": "Нас укроет ночь",
-      "query": "MACAN Нас укроет ночь",
       "synced": true
     },
     {
@@ -68,114 +68,114 @@
     },
     {
       "position": 10,
-      "artist": "MACAN",
-      "title": "Корабли",
-      "query": "MACAN Корабли",
-      "synced": true
-    },
-    {
-      "position": 11,
-      "artist": "MACAN & Step",
-      "title": "77 rus",
-      "query": "MACAN 77 rus",
-      "synced": true
-    },
-    {
-      "position": 12,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
-      "position": 13,
+      "position": 11,
       "artist": "MACAN",
-      "title": "Из-за тебя",
-      "query": "MACAN Из-за тебя",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
       "synced": true
     },
     {
-      "position": 14,
+      "position": 12,
       "artist": "MACAN & Step",
-      "title": "99 rus",
-      "query": "MACAN 99 rus",
+      "title": "77 rus",
+      "query": "MACAN 77 rus",
       "synced": true
     },
     {
-      "position": 15,
+      "position": 13,
       "artist": "МАЯК X",
       "title": "Украсть тебя",
       "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
-      "position": 16,
+      "position": 14,
       "artist": "MACAN",
-      "title": "Sade",
-      "query": "MACAN Sade",
+      "title": "Из-за тебя",
+      "query": "MACAN Из-за тебя",
       "synced": true
     },
     {
-      "position": 17,
+      "position": 15,
+      "artist": "MACAN & Step",
+      "title": "99 rus",
+      "query": "MACAN 99 rus",
+      "synced": true
+    },
+    {
+      "position": 16,
       "artist": "VILLIAN & madk1d",
       "title": "ДИНАСТИЯ",
       "query": "VILLIAN ДИНАСТИЯ",
       "synced": true
     },
     {
-      "position": 18,
+      "position": 17,
       "artist": "MACAN",
-      "title": "Formula 1",
-      "query": "MACAN Formula 1",
+      "title": "Sade",
+      "query": "MACAN Sade",
       "synced": true
     },
     {
-      "position": 19,
+      "position": 18,
       "artist": "MACAN",
       "title": "365",
       "query": "MACAN 365",
       "synced": true
     },
     {
-      "position": 20,
-      "artist": "MACAN & Jakone",
-      "title": "Темнота друг молодежи",
-      "query": "MACAN Темнота друг молодежи",
+      "position": 19,
+      "artist": "MACAN",
+      "title": "Formula 1",
+      "query": "MACAN Formula 1",
       "synced": true
     },
     {
-      "position": 21,
+      "position": 20,
       "artist": "MACAN",
       "title": "Ничего не бойся, я с тобой",
       "query": "MACAN Ничего не бойся, я с тобой",
       "synced": true
     },
     {
-      "position": 22,
-      "artist": "MACAN & Вектор А",
-      "title": "Забываю дышать",
-      "query": "MACAN Забываю дышать",
+      "position": 21,
+      "artist": "MACAN & Jakone",
+      "title": "Темнота друг молодежи",
+      "query": "MACAN Темнота друг молодежи",
       "synced": true
     },
     {
-      "position": 23,
+      "position": 22,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
       "synced": true
     },
     {
+      "position": 23,
+      "artist": "MACAN & Вектор А",
+      "title": "Забываю дышать",
+      "query": "MACAN Забываю дышать",
+      "synced": true
+    },
+    {
       "position": 24,
-      "artist": "MACAN",
-      "title": "Сколько",
-      "query": "MACAN Сколько",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "MACAN",
-      "title": "Времени вагон",
-      "query": "MACAN Времени вагон",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "query": "Kimo Sounds Rise Slow",
       "synced": true
     }
   ]
