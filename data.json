@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-22T12:00:20+00:00",
-  "updated_msk": "22.12.2026 15:00",
+  "updated": "2026-12-23T11:46:24+00:00",
+  "updated_msk": "23.12.2026 14:46",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
       "position": 1,
       "artist": "MACAN",
-      "title": "Без названия 2",
-      "query": "MACAN Без названия 2",
+      "title": "Terminal C",
+      "query": "MACAN Terminal C",
       "synced": true
     },
     {
       "position": 2,
       "artist": "MACAN",
-      "title": "Terminal C",
-      "query": "MACAN Terminal C",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
       "synced": true
     },
     {
@@ -61,37 +61,37 @@
     },
     {
       "position": 9,
-      "artist": "MACAN",
-      "title": "Бонсай",
-      "query": "MACAN Бонсай",
-      "synced": true
-    },
-    {
-      "position": 10,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
+      "position": 10,
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
+      "synced": true
+    },
+    {
       "position": 11,
       "artist": "MACAN",
-      "title": "Корабли",
-      "query": "MACAN Корабли",
+      "title": "Бонсай",
+      "query": "MACAN Бонсай",
       "synced": true
     },
     {
       "position": 12,
-      "artist": "MACAN & Step",
-      "title": "77 rus",
-      "query": "MACAN 77 rus",
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
       "synced": true
     },
     {
       "position": 13,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
+      "artist": "MACAN",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
       "synced": true
     },
     {
@@ -104,15 +104,15 @@
     {
       "position": 15,
       "artist": "MACAN & Step",
-      "title": "99 rus",
-      "query": "MACAN 99 rus",
+      "title": "77 rus",
+      "query": "MACAN 77 rus",
       "synced": true
     },
     {
       "position": 16,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
+      "artist": "MACAN & Step",
+      "title": "99 rus",
+      "query": "MACAN 99 rus",
       "synced": true
     },
     {
@@ -131,44 +131,44 @@
     },
     {
       "position": 19,
-      "artist": "MACAN",
-      "title": "Formula 1",
-      "query": "MACAN Formula 1",
-      "synced": true
-    },
-    {
-      "position": 20,
-      "artist": "MACAN",
-      "title": "Ничего не бойся, я с тобой",
-      "query": "MACAN Ничего не бойся, я с тобой",
-      "synced": true
-    },
-    {
-      "position": 21,
-      "artist": "MACAN & Jakone",
-      "title": "Темнота друг молодежи",
-      "query": "MACAN Темнота друг молодежи",
-      "synced": true
-    },
-    {
-      "position": 22,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
       "synced": true
     },
     {
+      "position": 20,
+      "artist": "NEMIGA & Дорогой Дневник",
+      "title": "Весь этот мир",
+      "query": "NEMIGA Весь этот мир",
+      "synced": true
+    },
+    {
+      "position": 21,
+      "artist": "MACAN",
+      "title": "Formula 1",
+      "query": "MACAN Formula 1",
+      "synced": true
+    },
+    {
+      "position": 22,
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "synced": true
+    },
+    {
       "position": 23,
-      "artist": "MACAN & Вектор А",
-      "title": "Забываю дышать",
-      "query": "MACAN Забываю дышать",
+      "artist": "MACAN & Jakone",
+      "title": "Темнота друг молодежи",
+      "query": "MACAN Темнота друг молодежи",
       "synced": true
     },
     {
       "position": 24,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "MACAN",
+      "title": "Ничего не бойся, я с тобой",
+      "query": "MACAN Ничего не бойся, я с тобой",
       "synced": true
     },
     {
