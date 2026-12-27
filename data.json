@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T11:14:11+00:00",
-  "updated_msk": "26.12.2026 14:14",
+  "updated": "2026-12-27T11:24:22+00:00",
+  "updated_msk": "27.12.2026 14:24",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -12,44 +12,44 @@
     },
     {
       "position": 2,
-      "artist": "MACAN",
-      "title": "Terminal C",
-      "query": "MACAN Terminal C",
-      "synced": true
-    },
-    {
-      "position": 3,
       "artist": "Icegergert & A-THIS 52",
       "title": "Не виновен",
       "query": "Icegergert Не виновен",
       "synced": true
     },
     {
-      "position": 4,
+      "position": 3,
       "artist": "MACAN",
-      "title": "Без названия 2",
-      "query": "MACAN Без названия 2",
+      "title": "Terminal C",
+      "query": "MACAN Terminal C",
       "synced": true
     },
     {
-      "position": 5,
+      "position": 4,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
+      "position": 5,
+      "artist": "MACAN",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
+      "synced": true
+    },
+    {
       "position": 6,
-      "artist": "MACAN & Полка",
-      "title": "Запах духов",
-      "query": "MACAN Запах духов",
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
       "synced": true
     },
     {
       "position": 7,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
+      "artist": "MACAN & Полка",
+      "title": "Запах духов",
+      "query": "MACAN Запах духов",
       "synced": true
     },
     {
@@ -61,16 +61,16 @@
     },
     {
       "position": 9,
-      "artist": "MACAN",
-      "title": "Goodbye America",
-      "query": "MACAN Goodbye America",
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
       "synced": true
     },
     {
       "position": 10,
       "artist": "MACAN",
-      "title": "MAX",
-      "query": "MACAN MAX",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
       "synced": true
     },
     {
@@ -82,16 +82,16 @@
     },
     {
       "position": 12,
-      "artist": "MACAN & YASMI",
-      "title": "tipa",
-      "query": "MACAN tipa",
+      "artist": "MACAN",
+      "title": "MAX",
+      "query": "MACAN MAX",
       "synced": true
     },
     {
       "position": 13,
-      "artist": "Wham!",
-      "title": "Last Christmas (Single Version)",
-      "query": "Wham! Last Christmas (Single Version)",
+      "artist": "MACAN & YASMI",
+      "title": "tipa",
+      "query": "MACAN tipa",
       "synced": true
     },
     {
@@ -110,16 +110,16 @@
     },
     {
       "position": 16,
-      "artist": "MACAN",
-      "title": "Корабли",
-      "query": "MACAN Корабли",
+      "artist": "MACAN & Step",
+      "title": "99 rus",
+      "query": "MACAN 99 rus",
       "synced": true
     },
     {
       "position": 17,
-      "artist": "MACAN & Step",
-      "title": "99 rus",
-      "query": "MACAN 99 rus",
+      "artist": "MACAN",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
       "synced": true
     },
     {
@@ -131,24 +131,24 @@
     },
     {
       "position": 19,
+      "artist": "Чёрный капитал & Елена Народная",
+      "title": "Нравишься",
+      "query": "Чёрный капитал Нравишься",
+      "synced": false
+    },
+    {
+      "position": 20,
       "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
       "title": "Flower In A Hurricane [From GTAVI: Original Score]",
       "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
       "synced": true
     },
     {
-      "position": 20,
-      "artist": "MACAN",
-      "title": "Бонсай",
-      "query": "MACAN Бонсай",
-      "synced": true
-    },
-    {
       "position": 21,
-      "artist": "Чёрный капитал & Елена Народная",
-      "title": "Нравишься",
-      "query": "Чёрный капитал Нравишься",
-      "synced": false
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "query": "Mariah Carey All I Want for Christmas Is You",
+      "synced": true
     },
     {
       "position": 22,
@@ -159,9 +159,9 @@
     },
     {
       "position": 23,
-      "artist": "MACAN & Step",
-      "title": "77 rus",
-      "query": "MACAN 77 rus",
+      "artist": "MACAN",
+      "title": "Бонсай",
+      "query": "MACAN Бонсай",
       "synced": true
     },
     {
