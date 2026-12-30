@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T12:59:30+00:00",
-  "updated_msk": "29.12.2026 15:59",
+  "updated": "2026-12-30T12:11:36+00:00",
+  "updated_msk": "30.12.2026 15:11",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -40,16 +40,16 @@
     },
     {
       "position": 6,
-      "artist": "MACAN",
-      "title": "Без названия 2",
-      "query": "MACAN Без названия 2",
+      "artist": "MACAN & Полка",
+      "title": "Запах духов",
+      "query": "MACAN Запах духов",
       "synced": true
     },
     {
       "position": 7,
-      "artist": "MACAN & Полка",
-      "title": "Запах духов",
-      "query": "MACAN Запах духов",
+      "artist": "MACAN",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
       "synced": true
     },
     {
@@ -61,9 +61,9 @@
     },
     {
       "position": 9,
-      "artist": "MACAN",
-      "title": "Goodbye America",
-      "query": "MACAN Goodbye America",
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
       "synced": true
     },
     {
@@ -75,9 +75,9 @@
     },
     {
       "position": 11,
-      "artist": "Wham!",
-      "title": "Last Christmas (Single Version)",
-      "query": "Wham! Last Christmas (Single Version)",
+      "artist": "MACAN",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
       "synced": true
     },
     {
@@ -89,23 +89,23 @@
     },
     {
       "position": 13,
+      "artist": "NEMIGA & Дорогой Дневник",
+      "title": "Весь этот мир",
+      "query": "NEMIGA Весь этот мир",
+      "synced": true
+    },
+    {
+      "position": 14,
       "artist": "MACAN & YASMI",
       "title": "tipa",
       "query": "MACAN tipa",
       "synced": true
     },
     {
-      "position": 14,
+      "position": 15,
       "artist": "MACAN",
       "title": "MAX",
       "query": "MACAN MAX",
-      "synced": true
-    },
-    {
-      "position": 15,
-      "artist": "NEMIGA & Дорогой Дневник",
-      "title": "Весь этот мир",
-      "query": "NEMIGA Весь этот мир",
       "synced": true
     },
     {
@@ -117,23 +117,23 @@
     },
     {
       "position": 17,
-      "artist": "MACAN",
-      "title": "Корабли",
-      "query": "MACAN Корабли",
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "query": "Mariah Carey All I Want for Christmas Is You",
       "synced": true
     },
     {
       "position": 18,
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "query": "Kimo Sounds Rise Slow",
+      "artist": "BEARWOLF",
+      "title": "Феникс",
+      "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
       "position": 19,
-      "artist": "BEARWOLF",
-      "title": "Феникс",
-      "query": "BEARWOLF Феникс",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
@@ -145,37 +145,37 @@
     },
     {
       "position": 21,
+      "artist": "MACAN",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
+      "synced": true
+    },
+    {
+      "position": 22,
       "artist": "Big Baby Tape & kizaru",
       "title": "Windows",
       "query": "Big Baby Tape Windows",
       "synced": true
     },
     {
-      "position": 22,
+      "position": 23,
       "artist": "ENZRO",
       "title": "Ты не бойся ночи",
       "query": "ENZRO Ты не бойся ночи",
       "synced": true
     },
     {
-      "position": 23,
-      "artist": "Mariah Carey",
-      "title": "All I Want for Christmas Is You",
-      "query": "Mariah Carey All I Want for Christmas Is You",
-      "synced": true
-    },
-    {
       "position": 24,
       "artist": "MACAN",
-      "title": "Из-за тебя",
-      "query": "MACAN Из-за тебя",
+      "title": "Бонсай",
+      "query": "MACAN Бонсай",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "MACAN",
-      "title": "Бонсай",
-      "query": "MACAN Бонсай",
+      "artist": "Icegergert & Zivert",
+      "title": "БАНК",
+      "query": "Icegergert БАНК",
       "synced": true
     }
   ]
