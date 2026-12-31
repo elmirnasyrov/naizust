@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T12:11:36+00:00",
-  "updated_msk": "30.12.2026 15:11",
+  "updated": "2026-12-31T12:40:07+00:00",
+  "updated_msk": "31.12.2026 15:40",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
@@ -12,23 +12,23 @@
     },
     {
       "position": 2,
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
+      "synced": true
+    },
+    {
+      "position": 3,
       "artist": "Icegergert & A-THIS 52",
       "title": "Не виновен",
       "query": "Icegergert Не виновен",
       "synced": true
     },
     {
-      "position": 3,
+      "position": 4,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
-      "synced": true
-    },
-    {
-      "position": 4,
-      "artist": "MACAN",
-      "title": "Terminal C",
-      "query": "MACAN Terminal C",
       "synced": true
     },
     {
@@ -40,121 +40,121 @@
     },
     {
       "position": 6,
-      "artist": "MACAN & Полка",
-      "title": "Запах духов",
-      "query": "MACAN Запах духов",
+      "artist": "MACAN",
+      "title": "Terminal C",
+      "query": "MACAN Terminal C",
       "synced": true
     },
     {
       "position": 7,
-      "artist": "MACAN",
-      "title": "Без названия 2",
-      "query": "MACAN Без названия 2",
-      "synced": true
-    },
-    {
-      "position": 8,
       "artist": "МАЯК X",
       "title": "Украсть тебя",
       "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
+      "position": 8,
+      "artist": "Дискотека Авария",
+      "title": "Новогодняя",
+      "query": "Дискотека Авария Новогодняя",
+      "synced": true
+    },
+    {
       "position": 9,
-      "artist": "Wham!",
-      "title": "Last Christmas (Single Version)",
-      "query": "Wham! Last Christmas (Single Version)",
-      "synced": true
-    },
-    {
-      "position": 10,
-      "artist": "Чёрный капитал & Елена Народная",
-      "title": "Нравишься",
-      "query": "Чёрный капитал Нравишься",
-      "synced": false
-    },
-    {
-      "position": 11,
-      "artist": "MACAN",
-      "title": "Goodbye America",
-      "query": "MACAN Goodbye America",
-      "synced": true
-    },
-    {
-      "position": 12,
-      "artist": "By Индия, Xcho & МОТ",
-      "title": "Шадэ",
-      "query": "By Индия Шадэ",
-      "synced": true
-    },
-    {
-      "position": 13,
-      "artist": "NEMIGA & Дорогой Дневник",
-      "title": "Весь этот мир",
-      "query": "NEMIGA Весь этот мир",
-      "synced": true
-    },
-    {
-      "position": 14,
-      "artist": "MACAN & YASMI",
-      "title": "tipa",
-      "query": "MACAN tipa",
-      "synced": true
-    },
-    {
-      "position": 15,
-      "artist": "MACAN",
-      "title": "MAX",
-      "query": "MACAN MAX",
-      "synced": true
-    },
-    {
-      "position": 16,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
-      "synced": true
-    },
-    {
-      "position": 17,
       "artist": "Mariah Carey",
       "title": "All I Want for Christmas Is You",
       "query": "Mariah Carey All I Want for Christmas Is You",
       "synced": true
     },
     {
+      "position": 10,
+      "artist": "MACAN & Полка",
+      "title": "Запах духов",
+      "query": "MACAN Запах духов",
+      "synced": true
+    },
+    {
+      "position": 11,
+      "artist": "MACAN",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
+      "synced": true
+    },
+    {
+      "position": 12,
+      "artist": "Чёрный капитал & Елена Народная",
+      "title": "Нравишься",
+      "query": "Чёрный капитал Нравишься",
+      "synced": false
+    },
+    {
+      "position": 13,
+      "artist": "By Индия, Xcho & МОТ",
+      "title": "Шадэ",
+      "query": "By Индия Шадэ",
+      "synced": true
+    },
+    {
+      "position": 14,
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "query": "Bobby Helms Jingle Bell Rock",
+      "synced": true
+    },
+    {
+      "position": 15,
+      "artist": "NEMIGA & Дорогой Дневник",
+      "title": "Весь этот мир",
+      "query": "NEMIGA Весь этот мир",
+      "synced": true
+    },
+    {
+      "position": 16,
+      "artist": "MACAN",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
+      "synced": true
+    },
+    {
+      "position": 17,
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "synced": true
+    },
+    {
       "position": 18,
+      "artist": "MACAN",
+      "title": "MAX",
+      "query": "MACAN MAX",
+      "synced": true
+    },
+    {
+      "position": 19,
       "artist": "BEARWOLF",
       "title": "Феникс",
       "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
-      "position": 19,
+      "position": 20,
       "artist": "Kimo Sounds",
       "title": "Rise Slow",
       "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
-      "position": 20,
-      "artist": "MACAN & Step",
-      "title": "99 rus",
-      "query": "MACAN 99 rus",
-      "synced": true
-    },
-    {
       "position": 21,
-      "artist": "MACAN",
-      "title": "Корабли",
-      "query": "MACAN Корабли",
+      "artist": "MACAN & YASMI",
+      "title": "tipa",
+      "query": "MACAN tipa",
       "synced": true
     },
     {
       "position": 22,
-      "artist": "Big Baby Tape & kizaru",
-      "title": "Windows",
-      "query": "Big Baby Tape Windows",
+      "artist": "Dean Martin",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "query": "Dean Martin Let It Snow! Let It Snow! Let It Snow!",
       "synced": true
     },
     {
@@ -166,16 +166,16 @@
     },
     {
       "position": 24,
-      "artist": "MACAN",
-      "title": "Бонсай",
-      "query": "MACAN Бонсай",
+      "artist": "Brenda Lee",
+      "title": "Rockin' Around the Christmas Tree (Single Version)",
+      "query": "Brenda Lee Rockin' Around the Christmas Tree (Single Version)",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "Icegergert & Zivert",
-      "title": "БАНК",
-      "query": "Icegergert БАНК",
+      "artist": "MACAN",
+      "title": "Корабли",
+      "query": "MACAN Корабли",
       "synced": true
     }
   ]
