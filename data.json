@@ -1,181 +1,181 @@
 {
-  "updated": "2027-01-01T13:07:48+00:00",
-  "updated_msk": "01.01.2027 16:07",
+  "updated": "2027-01-02T11:43:06+00:00",
+  "updated_msk": "02.01.2027 14:43",
   "source": "Чарт Apple Music, Россия: самые прослушиваемые песни",
   "songs": [
     {
       "position": 1,
-      "artist": "Wham!",
-      "title": "Last Christmas (Single Version)",
-      "query": "Wham! Last Christmas (Single Version)",
-      "synced": true
-    },
-    {
-      "position": 2,
-      "artist": "Дискотека Авария",
-      "title": "Новогодняя",
-      "query": "Дискотека Авария Новогодняя",
-      "synced": true
-    },
-    {
-      "position": 3,
-      "artist": "Mariah Carey",
-      "title": "All I Want for Christmas Is You",
-      "query": "Mariah Carey All I Want for Christmas Is You",
-      "synced": true
-    },
-    {
-      "position": 4,
       "artist": "MACAN & Kiliana",
       "title": "Нас укроет ночь",
       "query": "MACAN Нас укроет ночь",
       "synced": true
     },
     {
-      "position": 5,
-      "artist": "Bobby Helms",
-      "title": "Jingle Bell Rock",
-      "query": "Bobby Helms Jingle Bell Rock",
+      "position": 2,
+      "artist": "Wham!",
+      "title": "Last Christmas (Single Version)",
+      "query": "Wham! Last Christmas (Single Version)",
       "synced": true
     },
     {
-      "position": 6,
-      "artist": "VILLIAN & madk1d",
-      "title": "ДИНАСТИЯ",
-      "query": "VILLIAN ДИНАСТИЯ",
+      "position": 3,
+      "artist": "Дискотека Авария",
+      "title": "Новогодняя",
+      "query": "Дискотека Авария Новогодняя",
       "synced": true
     },
     {
-      "position": 7,
-      "artist": "Dean Martin",
-      "title": "Let It Snow! Let It Snow! Let It Snow!",
-      "query": "Dean Martin Let It Snow! Let It Snow! Let It Snow!",
-      "synced": true
-    },
-    {
-      "position": 8,
+      "position": 4,
       "artist": "Koss & ПЛУТТО",
       "title": "Земляк",
       "query": "Koss Земляк",
       "synced": true
     },
     {
-      "position": 9,
-      "artist": "Brenda Lee",
-      "title": "Rockin' Around the Christmas Tree (Single Version)",
-      "query": "Brenda Lee Rockin' Around the Christmas Tree (Single Version)",
+      "position": 5,
+      "artist": "VILLIAN & madk1d",
+      "title": "ДИНАСТИЯ",
+      "query": "VILLIAN ДИНАСТИЯ",
       "synced": true
     },
     {
-      "position": 10,
-      "artist": "Верка Сердючка",
-      "title": "Новогодняя",
-      "query": "Верка Сердючка Новогодняя",
-      "synced": true
-    },
-    {
-      "position": 11,
+      "position": 6,
       "artist": "Icegergert & A-THIS 52",
       "title": "Не виновен",
       "query": "Icegergert Не виновен",
       "synced": true
     },
     {
-      "position": 12,
-      "artist": "Andy Williams",
-      "title": "It's the Most Wonderful Time of the Year",
-      "query": "Andy Williams It's the Most Wonderful Time of the Year",
+      "position": 7,
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "query": "Mariah Carey All I Want for Christmas Is You",
       "synced": true
     },
     {
-      "position": 13,
-      "artist": "Kelly Clarkson",
-      "title": "Underneath the Tree",
-      "query": "Kelly Clarkson Underneath the Tree",
-      "synced": true
-    },
-    {
-      "position": 14,
-      "artist": "Michael Bublé",
-      "title": "It's Beginning To Look a Lot Like Christmas",
-      "query": "Michael Bublé It's Beginning To Look a Lot Like Christmas",
-      "synced": true
-    },
-    {
-      "position": 15,
+      "position": 8,
       "artist": "By Индия, Xcho & МОТ",
       "title": "Шадэ",
       "query": "By Индия Шадэ",
       "synced": true
     },
     {
-      "position": 16,
-      "artist": "МАЯК X",
-      "title": "Украсть тебя",
-      "query": "МАЯК X Украсть тебя",
+      "position": 9,
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "query": "Bobby Helms Jingle Bell Rock",
       "synced": true
     },
     {
-      "position": 17,
+      "position": 10,
       "artist": "Чёрный капитал & Елена Народная",
       "title": "Нравишься",
       "query": "Чёрный капитал Нравишься",
       "synced": false
     },
     {
-      "position": 18,
-      "artist": "MACAN",
-      "title": "Terminal C",
-      "query": "MACAN Terminal C",
+      "position": 11,
+      "artist": "МАЯК X",
+      "title": "Украсть тебя",
+      "query": "МАЯК X Украсть тебя",
       "synced": true
     },
     {
-      "position": 19,
-      "artist": "MACAN & Полка",
-      "title": "Запах духов",
-      "query": "MACAN Запах духов",
-      "synced": true
-    },
-    {
-      "position": 20,
-      "artist": "Son Savage",
-      "title": "Christmas Every Day",
-      "query": "Son Savage Christmas Every Day",
-      "synced": true
-    },
-    {
-      "position": 21,
+      "position": 12,
       "artist": "NEMIGA & Дорогой Дневник",
       "title": "Весь этот мир",
       "query": "NEMIGA Весь этот мир",
       "synced": true
     },
     {
+      "position": 13,
+      "artist": "MACAN & Полка",
+      "title": "Запах духов",
+      "query": "MACAN Запах духов",
+      "synced": true
+    },
+    {
+      "position": 14,
+      "artist": "MACAN",
+      "title": "Terminal C",
+      "query": "MACAN Terminal C",
+      "synced": true
+    },
+    {
+      "position": 15,
+      "artist": "Dean Martin",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "query": "Dean Martin Let It Snow! Let It Snow! Let It Snow!",
+      "synced": true
+    },
+    {
+      "position": 16,
+      "artist": "Brenda Lee",
+      "title": "Rockin' Around the Christmas Tree (Single Version)",
+      "query": "Brenda Lee Rockin' Around the Christmas Tree (Single Version)",
+      "synced": true
+    },
+    {
+      "position": 17,
+      "artist": "MACAN",
+      "title": "Без названия 2",
+      "query": "MACAN Без названия 2",
+      "synced": true
+    },
+    {
+      "position": 18,
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "synced": true
+    },
+    {
+      "position": 19,
+      "artist": "ENZRO",
+      "title": "Ты не бойся ночи",
+      "query": "ENZRO Ты не бойся ночи",
+      "synced": true
+    },
+    {
+      "position": 20,
+      "artist": "Верка Сердючка",
+      "title": "Новогодняя",
+      "query": "Верка Сердючка Новогодняя",
+      "synced": true
+    },
+    {
+      "position": 21,
+      "artist": "Andy Williams",
+      "title": "It's the Most Wonderful Time of the Year",
+      "query": "Andy Williams It's the Most Wonderful Time of the Year",
+      "synced": true
+    },
+    {
       "position": 22,
-      "artist": "Андрей Губин",
-      "title": "Зима-холода",
-      "query": "Андрей Губин Зима-холода",
+      "artist": "BEARWOLF",
+      "title": "Феникс",
+      "query": "BEARWOLF Феникс",
       "synced": true
     },
     {
       "position": 23,
-      "artist": "Frank Sinatra",
-      "title": "Santa Claus Is Comin' to Town",
-      "query": "Frank Sinatra Santa Claus Is Comin' to Town",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "query": "Kimo Sounds Rise Slow",
       "synced": true
     },
     {
       "position": 24,
-      "artist": "José Feliciano",
-      "title": "Feliz Navidad",
-      "query": "José Feliciano Feliz Navidad",
+      "artist": "MACAN",
+      "title": "Goodbye America",
+      "query": "MACAN Goodbye America",
       "synced": true
     },
     {
       "position": 25,
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "query": "Justice Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "Kelly Clarkson",
+      "title": "Underneath the Tree",
+      "query": "Kelly Clarkson Underneath the Tree",
       "synced": true
     }
   ]
